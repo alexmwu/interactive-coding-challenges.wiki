@@ -1,3 +1,13 @@
+## Challenges
+
+[Image Credits](#credits)
+
+<br/>
+<p>
+  <img src="https://raw.githubusercontent.com/donnemartin/interactive-coding-challenges/master/images/arrays_nltk.png">
+</p>
+<br/>
+
 ### Arrays and Strings
 
 | Done | Challenge | Static Notebook |
